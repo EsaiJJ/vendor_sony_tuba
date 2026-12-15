@@ -1,0 +1,6 @@
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/bin,system/bin)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/etc,system/etc)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/framework,system/framework)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/lib,system/lib)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/lib64,system/lib64)
+PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,vendor/sony/tubassss/vendor,system/vendor)
