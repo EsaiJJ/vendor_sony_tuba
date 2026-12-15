@@ -18,3 +18,28 @@
 # Proprietary dependencies go here
 
 $(call inherit-product, vendor/sony/tubassss/tubass-vendor-blobs.mk)
+
+
+# No-telephony tubass target: exclude RIL/modem/IMS blobs from the copied vendor tree.
+PRODUCT_COPY_FILES := $(filter-out \
+    %/mtk-ril.so:% \
+    %/mtk-rilmd2.so:% \
+    %/mtkrild:% \
+    %/mtkrildmd2:% \
+    %/rilproxy:% \
+    %/ccci_mdinit:% \
+    %/ccci_fsd:% \
+    %/libril.so:% \
+    %/librilmtk.so:% \
+    %/librilmtkmd2.so:% \
+    %/libccci_util.so:% \
+    %/librilproxy.so:% \
+    %/librilproxyutils.so:% \
+    %/libmal_rilproxy.so:% \
+    %/mtk-rilproxy.so:% \
+    %/libem_modem_jni.so:% \
+    %/ImsService.apk:% \
+    %/modem_%.img:% \
+    %/dsp_%.bin:% \
+    %/boot_3g.rom:% \
+    $(PRODUCT_COPY_FILES))
