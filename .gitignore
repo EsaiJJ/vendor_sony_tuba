@@ -1,0 +1,2 @@
+# No-telephony test build: do not package IMS APK
+vendor/priv-app/ImsService/ImsService.apk
